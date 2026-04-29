@@ -6,7 +6,7 @@ Le dossier `quebec-provincial` rassemble les ressources officielles d'Elections 
 
 ### Contenu
 
-- `quebec-provincial/DGE-202-VF.pdf`: PDF officiel telecharge depuis Elections Quebec.
+- `quebec-provincial/documentation-electionsquebec/DGE-202-VF.pdf`: PDF officiel telecharge depuis Elections Quebec.
 - `quebec-provincial/formulaire.md`: extraction et synthese du contenu public du document DGE-202-VF.
 - `quebec-provincial/how-to.md`: marche a suivre detaillee, avec checklist et etapes administratives.
 
